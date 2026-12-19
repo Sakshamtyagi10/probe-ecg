@@ -1,6 +1,7 @@
 # probe-ecg
 
 Reproduction code for the paper *Executable, Falsifiable Evidence for ECG Beat Classification: PVC Detection with External Validation and Calibrated Abstention*.
+
 Authors: Saksham Tyagi, Himanshi Chaudhary, Upendra Mishra (KIET Group of Institutions, Delhi-NCR, Ghaziabad, India)
 
 A single script (`probe_reproduce.py`) reproduces every deterministic number, table and figure in the paper from two public PhysioNet databases: the [MIT-BIH Arrhythmia Database](https://physionet.org/content/mitdb/1.0.0/), using the inter-patient DS1/DS2 split of de Chazal et al. (2004), and, for external validation, the [St Petersburg INCART 12-lead Arrhythmia Database](https://physionet.org/content/incartdb/1.0.0/).
